@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace CursoCSharp.EstruturasDeControle {
+namespace CursoCSharp.Exercicios {
     internal class ExIf {
         public static void Executar() {
             /*Exercicio 1
@@ -153,7 +153,7 @@ namespace CursoCSharp.EstruturasDeControle {
             */
 
 
-            /*Exercicio8*/
+            /*Exercicio8
             Console.WriteLine("Digite o nome do jogador: ");
             string nome = Console.ReadLine();
 
@@ -187,7 +187,7 @@ namespace CursoCSharp.EstruturasDeControle {
             Console.WriteLine($"Assistências: {assistencia}");
             Console.WriteLine($"Pontuação total: {pontuacao} pontos");
             Console.WriteLine($"Classificação: {classificacao}");
-
+            */
 
 
 
